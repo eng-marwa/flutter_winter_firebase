@@ -3,12 +3,18 @@ import 'package:flutter/material.dart';
 import 'package:flutter_winter_firebase/core/services/firebase_auth_service.dart';
 import 'package:flutter_winter_firebase/core/services/firebase_db_service.dart';
 import 'package:flutter_winter_firebase/features/home/data/model/app_user_model.dart';
+import 'package:supabase_flutter/supabase_flutter.dart';
 
 class ProfileDataSource {
   final FirebaseAuthService _firebaseAuthService;
   final FirebaseDbService _firebaseDbService;
+  final SupabaseClient _supabaseClient;
 
-  ProfileDataSource(this._firebaseAuthService, this._firebaseDbService);
+  ProfileDataSource(
+    this._firebaseAuthService,
+    this._firebaseDbService,
+    this._supabaseClient,
+  );
 
   Future<bool> signOut() async {
     return await _firebaseAuthService.signOut();

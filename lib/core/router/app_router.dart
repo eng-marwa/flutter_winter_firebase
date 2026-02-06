@@ -8,6 +8,7 @@ import 'package:flutter_winter_firebase/features/auth/presentantion/screens/regi
 import 'package:flutter_winter_firebase/features/auth/presentantion/widgets/register_form.dart';
 import 'package:flutter_winter_firebase/features/home/presentation/cubits/profile_cubit.dart';
 import 'package:flutter_winter_firebase/features/home/presentation/screens/main_screen.dart';
+import 'package:flutter_winter_firebase/features/home/presentation/screens/notifications_screen.dart';
 import 'package:flutter_winter_firebase/features/splash/presentation/cubit/splash_cubit.dart';
 import 'package:flutter_winter_firebase/features/splash/presentation/screens/splash_screen.dart';
 
@@ -51,6 +52,11 @@ class AppRouter {
                 ],
                 child: MainScreen(),
               ),
+        );
+      case Routes.notification:
+        return MaterialPageRoute(
+          builder: (context) => NotificationsScreen(),
+          settings: settings,
         );
       default:
         return undefinedRoute();

@@ -17,10 +17,13 @@ import 'package:flutter_winter_firebase/features/home/domain/use_cases/update_pr
 import 'package:flutter_winter_firebase/features/home/presentation/cubits/profile_cubit.dart';
 import 'package:flutter_winter_firebase/features/splash/presentation/cubit/splash_cubit.dart';
 import 'package:get_it/get_it.dart';
+import 'package:supabase_flutter/supabase_flutter.dart';
 
 GetIt sl = GetIt.instance;
 
 void setupDependencies() {
+  final supBase = Supabase.instance.client;
+
   //services
   sl.registerLazySingleton<FirebaseAuthService>(
     () => FirebaseAuthService.authService,

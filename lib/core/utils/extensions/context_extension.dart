@@ -53,8 +53,9 @@ extension ContextExtension on BuildContext {
     );
   }
 
-  void navigateTo(String page) {
-    Navigator.pushNamed(this, page);
+  void navigateTo(String page, {String? arg}) {
+    debugPrint(arg);
+    Navigator.pushNamed(this, page, arguments: arg);
   }
 
   void navigateReplacement(String page) {

@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_winter_firebase/features/home/presentation/screens/chat_screen.dart';
+import 'package:flutter_winter_firebase/features/chat/presentation/screens/chat_screen.dart';
 import 'package:flutter_winter_firebase/features/home/presentation/screens/home_screen.dart';
 import 'package:flutter_winter_firebase/features/home/presentation/screens/notifications_screen.dart';
 import 'package:flutter_winter_firebase/features/home/presentation/screens/profile_screen.dart';
